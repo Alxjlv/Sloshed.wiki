@@ -6,3 +6,5 @@ Distance matrix API takes these locations and and calculates distances which cou
 
 Directions API for when a user has selected a location. https://developers.google.com/maps/documentation/directions/start 
 *Directions API also has route estimations so could be used instead.
+
+Safe drinking. If someone is too sloshed, they should not be able to use app. Maybe user Gyroscope API/some other 'drunk test'.
