@@ -8,3 +8,6 @@ Directions API for when a user has selected a location. https://developers.googl
 *Directions API also has route estimations so could be used instead.
 
 Safe drinking. If someone is too sloshed, they should not be able to use app. Maybe user Gyroscope API/some other 'drunk test'. *Good for community theme.
+
+Geo location API
+https://developers.google.com/maps/documentation/geolocation/overview
