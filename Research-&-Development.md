@@ -6,3 +6,7 @@ https://developers.google.com/places/web-service/overview
 ***
 
 Mapbox (https://www.mapbox.com/) is an alternative mapping service - cheaper but a little buggy at times - but easy to make look visually pretty
+
+***
+
+Should include some safety thing so as to not overly promote alcoholism - blocks user if it senses drunken behaviour or if they have been using the app for too long?
