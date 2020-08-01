@@ -11,5 +11,6 @@ Directions API for when a user has selected a location. https://developers.googl
 
 Safe drinking. If someone is too sloshed, they should not be able to use app. Maybe user Gyroscope API/some other 'drunk test'. *Good for community theme.
 
-Geo location API
+Possible Geo location APIs
 https://developers.google.com/maps/documentation/geolocation/overview
+https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API
