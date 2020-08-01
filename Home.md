@@ -2,6 +2,7 @@ Welcome to the Sloshed wiki!
 
 Places API used for finding drink locations in a specific radius. https://developers.google.com/places/web-service/overview 
 https://developers.google.com/maps/documentation/javascript/places#place_search_requests
+Returns an array of SearchResult objects in JSON format - https://developers.google.com/places/web-service/search#PlaceSearchResults
 
 Distance matrix API takes these locations and and calculates distances which could be used for recommendations. https://developers.google.com/maps/documentation/distance-matrix/overview 
 
